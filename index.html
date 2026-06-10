@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Available Companies</h2>
+    <div id="applications-list"></div>
+
+    <form id="jobForm">
+        <input type="text" id="company" placeholder="Company Name" required>
+
+        <input type="text" id="position" placeholder="Job Position" required>
+
+        <select id="status">
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+
+        <textarea id="notes" placeholder="Notes"></textarea>
+
+        <button type="submit">Add Application</button>
+        <button type="button" onclick="loadCompaniesFromAPI()">Load Sample Companies</button>
+    </form>
+
+    <div id="applicationList"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
